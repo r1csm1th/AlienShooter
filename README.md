@@ -8,6 +8,7 @@ A neon synthwave arcade shooter for phones and desktop. Aliens in cool sunglasse
 - Combo scoring and five power-ups (rapid fire, spread, piercing, shield, nova bomb)
 - Built-in synthwave soundtrack and sound effects (separate music and sound toggles)
 - Continue from the level you reached after game over
+- Animated neon boat with a recoiling ray gun, bobbing on glowing waves
 - Relaxed and Classic modes, suitable for ages 5 to 100
 - Single file, no dependencies, no build step
 
