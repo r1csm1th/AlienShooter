@@ -1,4 +1,4 @@
-# Neon Alien Blaster
+# Neon Alien Shooter
 
 A neon synthwave arcade shooter for phones and desktop. Aliens in cool sunglasses invade; drag to aim your ray gun and hold to fire glowing blue balls.
 

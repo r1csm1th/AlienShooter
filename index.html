@@ -2,7 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Neon Alien Blaster</title>
+<title>Neon Alien Shooter</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Neon Alien Shooter">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#12042b">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#12042b;--panel:#1d0846;--ink:#ffffff;--pink:#ff3df2;--cyan:#27e8ff;--yellow:#ffe14d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -134,7 +140,7 @@ wrap.addEventListener('pointerdown',e=>{if(S!=='play'||e.target.closest('button'
 wrap.addEventListener('pointermove',e=>{if(S==='play')setAim(e)});
 for(const ev of['pointerup','pointercancel','pointerleave'])wrap.addEventListener(ev,()=>{down=false});
 function card(inner){ov.innerHTML='<div class="card">'+inner+'</div>';ov.hidden=false}
-function showMenu(){S='menu';card('<h1>Neon Alien Blaster</h1><p>The aliens in shades are invading!</p><p>Drag to aim. Hold to shoot.<br>Grab glowing capsules for power-ups.</p><div class="row"><button class="btn'+(relaxed?' sel':'')+'" id="m1">Relaxed</button><button class="btn'+(relaxed?'':' sel')+'" id="m2">Classic</button></div><button class="btn go" id="go">Play</button>');
+function showMenu(){S='menu';card('<h1>Neon Alien Shooter</h1><p>The aliens in shades are invading!</p><p>Drag to aim. Hold to shoot.<br>Grab glowing capsules for power-ups.</p><div class="row"><button class="btn'+(relaxed?' sel':'')+'" id="m1">Relaxed</button><button class="btn'+(relaxed?'':' sel')+'" id="m2">Classic</button></div><button class="btn go" id="go">Play</button>');
 $('m1').onclick=()=>{relaxed=true;showMenu()};$('m2').onclick=()=>{relaxed=false;showMenu()};$('go').onclick=start}
 function showOver(){card('<h1>Great shooting!</h1><p>Score <b>'+score+'</b><br>Level reached <b>'+level+'</b><br>Best <b>'+best+'</b></p><button class="btn go" id="again">Play again</button><button class="btn" id="menu">Menu</button>');$('again').onclick=start;$('menu').onclick=showMenu}
 function pause(){if(S!=='play')return;S='pause';down=false;card('<h1>Paused</h1><button class="btn go" id="res">Keep playing</button><button class="btn" id="menu">Quit to menu</button>');$('res').onclick=()=>{S='play';ov.hidden=true};$('menu').onclick=showMenu}
